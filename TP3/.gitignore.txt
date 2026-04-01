@@ -1,0 +1,9 @@
+# Binarios y ejecutables
+*.out
+*.exe
+build/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
